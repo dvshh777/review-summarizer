@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "rz99od8mlKaLiBAxeQhwu"
+uri = "file://review-summarizer-project.tar.gz"
+type = "unspecified"
+title = "Customer Review Summarizer — Full Project"

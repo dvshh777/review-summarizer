@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For smooth page transitions and micro-interactions"
+  "recharts": "For rendering beautiful sentiment analysis charts and data visualization"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes without conflicts"
+  "date-fns": "For formatting dates in the history sidebar"
+
+images:
+  - path: "artifacts/review-summarizer/public/images/hero-abstract.png"
+    description: "A clean, modern, abstract background with soft geometric shapes, glassmorphism elements, in a palette of deep indigo, soft teal, and off-white. Represents data analytics and natural language processing."
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react
+  - Assuming the API handles the heavy lifting of NLP and returns structured data synchronously for now.
+  - Using wouter for routing, framer-motion for transitions.
